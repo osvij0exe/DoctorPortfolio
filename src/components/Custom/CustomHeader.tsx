@@ -1,18 +1,19 @@
 import { useState } from "react"
 import { CiMenuBurger, CiSearch } from "react-icons/ci"
+import { doctorResumes } from "../../mocks/DoctorResume.mocks";
+
 
 export const CustomHeader = () => {
 
     const [isMenuOpen, setIsMenuOpen] = useState(false);
 
-
     return (
         <>
             <header className=" flex justify-between fixed backdrop-blur-md bg-white/90 shadow-sm top-0 left-0 z-50 w-full items-center border-2 border-emerald-500 border-l-emerald-500 border-x-0 border-t- py-2 px-3 md:px-24   drop-shadow-zinc-500">
 
-                <a className="flex items-center gap-3 hover:scale-105 transition-all">
+                <a className="inline-flex items-center gap-3 hover:scale-105 transition-all">
                     <img src="/src/assets/heart_logo.png" alt="Retrato de la Dra. Jessica Jocelyn" className="h-12 w-12 object-contain" />
-                    <p className="text-emerald-800">Dra. Jessica Jocelyn</p>
+                    <p className="text-emerald-800">{doctorResumes[0].prefix} {doctorResumes[0].givenName} {doctorResumes[0].familyName}</p>
                 </a>
 
                 <ul className="hidden xl:flex items-center gap-12 font-semibold text-base">
