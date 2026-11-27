@@ -18,7 +18,7 @@ export const TimeLine = () => {
                         <div className='grid grid-cols-[1rem_minmax(0,1fr)] items-stretch gap-x-4 md:grid-cols-[minmax(0,1fr)_1rem_minmax(0,1fr)] md:gap-x-6'>
                             <TimeLinePillar />
                             <div className={`col-start-2 row-start-1 min-w-0 ${event.direction === 'left' ? 'md:col-start-1' : 'md:col-start-3'}`}>
-                                <TimeLineEventCard heading={event.heading} subHeading={event.subHeading} />
+                                <TimeLineEventCard title={event.title} event={event.event} year={event.year} imagen={event.imagen} />
                             </div>
                         </div>
                         {index < timelineEvents.length - 1 && <TimeLineCircle />}
