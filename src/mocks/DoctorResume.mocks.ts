@@ -1,6 +1,6 @@
 export interface DoctorResume {
     id: string;
-    prefix: string;
+    prefix: Prefix;
     givenName: string;
     familyName: string;
     specialty: string;
@@ -24,3 +24,5 @@ export const doctorResumes: DoctorResume[] = [
     },
 
 ];
+
+export type Prefix = 'Dr.' | 'Dra.';
