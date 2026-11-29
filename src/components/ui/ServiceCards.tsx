@@ -1,6 +1,7 @@
 import { type DoctorServices, type Details, doctorServices } from '../../mocks/DoctorServices.mocks';
 import { TbClockHour4 } from 'react-icons/tb';
 import { CiCircleCheck } from 'react-icons/ci';
+import { AnchorButton } from './AnchorButton';
 
 export const ServiceCards = () => {
     return (
@@ -58,6 +59,7 @@ export const ServiceCards = () => {
                             ))}
                         </ul>
                     </div>
+                    <AnchorButton  buttonNanmeValue='Agendar cita'/>
                 </div>
             ))}
         </div>
