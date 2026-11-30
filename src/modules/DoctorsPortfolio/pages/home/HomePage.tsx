@@ -1,3 +1,4 @@
+import { AvailableTimeCard } from "../../components/AvailableTimeCard"
 import { CommonQuestion } from "../../components/CommonQuestion"
 import { DoctorResume } from "../../components/DoctorResume"
 import { DoctorServices } from "../../components/DoctorServices"
@@ -20,6 +21,7 @@ export const HomePage = () => {
 
         <CommonQuestion />
 
+        <AvailableTimeCard />
         </>
     )
 }
