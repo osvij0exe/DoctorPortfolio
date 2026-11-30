@@ -22,6 +22,7 @@ export const HomePage = () => {
         <CommonQuestion />
 
         <AvailableTimeCard />
+
         </>
     )
 }
