@@ -22,7 +22,7 @@ export const HeroSection = () => {
                     <p className="max-w-lg border-l-4 border-emerald-500 pl-4 text-pretty text-base leading-8 text-slate-700 sm:text-lg">
                         {heroSectionInformation[0].paragraph}
                     </p>
-                    <AnchorButton buttonNanmeValue="Agendar cita" />
+                    <AnchorButton buttonNameValue="Agendar cita" />
                 </div>
 
                 <div className="flex flex-col items-center gap-5 md:items-end">

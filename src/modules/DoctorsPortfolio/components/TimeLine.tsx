@@ -27,7 +27,7 @@ export const TimeLine = () => {
                 <TimeLineCircle />
             </div>
             <div className='mx-auto flex max-w-6xl justify-end'>
-                <AnchorButton buttonNanmeValue="Ver más ..." icon={<AiOutlineArrowRight />} />
+                <AnchorButton buttonNameValue="Ver más ..." rightIcon={<AiOutlineArrowRight />} />
             </div>
 
         </div>

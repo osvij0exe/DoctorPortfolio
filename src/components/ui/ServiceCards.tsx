@@ -59,7 +59,7 @@ export const ServiceCards = () => {
                             ))}
                         </ul>
                     </div>
-                    <AnchorButton  buttonNanmeValue='Agendar cita'/>
+                    <AnchorButton  buttonNameValue='Agendar cita'/>
                 </div>
             ))}
         </div>

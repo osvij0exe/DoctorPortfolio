@@ -1,10 +1,11 @@
 
 interface AnchorButtonProps {
-    buttonNanmeValue: string,
-    icon?: React.ReactNode
+    buttonNameValue: string,
+    rightIcon?: React.ReactNode,
+    leftIcon?: React.ReactNode
 }
 
-export const AnchorButton = ({ buttonNanmeValue, icon }: AnchorButtonProps) => {
+export const AnchorButton = ({ buttonNameValue, rightIcon, leftIcon }: AnchorButtonProps) => {
     return (
         <a
             href="*"
@@ -20,8 +21,9 @@ export const AnchorButton = ({ buttonNanmeValue, icon }: AnchorButtonProps) => {
                         focus-visible:outline-2 focus-visible:outline-offset-2 
                         focus-visible:outline-emerald-800 active:translate-y-0"
         >
-            {buttonNanmeValue}
-            {icon && <span className="inline-flex">{icon}</span>}
+            {leftIcon && <span className="inline-flex">{leftIcon}</span>}
+            {buttonNameValue}
+            {rightIcon && <span className="inline-flex">{rightIcon}</span>}
         </a>
     )
 }

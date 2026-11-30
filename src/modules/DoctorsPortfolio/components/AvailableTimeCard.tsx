@@ -1,5 +1,6 @@
 import { FaMapMarkerAlt, FaPhoneAlt } from "react-icons/fa"
 import { TbClockHour4 } from "react-icons/tb"
+import { AnchorButton } from "../../../components/ui/AnchorButton"
 
 export const AvailableTimeCard = () => {
     return (
@@ -52,10 +53,14 @@ export const AvailableTimeCard = () => {
                                     <span className="font-medium text-slate-700">
                                         Domingos y Festivos
                                     </span>
-                                    <span className="font-semibold text-emerald-700 bg-emerald-50 
+                                    <span className="font-semibold text-slate-400 bg-slate-200 
                                     px-3 py-1 rounded-lg">
                                         Cerrado
                                     </span>
+                                </li>
+                                <li className="flex items-center justify-between pb-3 border-b border-slate-100">
+                                    <AnchorButton leftIcon={<FaPhoneAlt className="w-4 h-4 text-white-100 shrink-0"/>} buttonNameValue="contactar"/>
+                                    
                                 </li>
                             </ul>
                             {/* ubicacion rapida */}
